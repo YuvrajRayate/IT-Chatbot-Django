@@ -1,0 +1,14 @@
+# Environments
+myworld/
+venv/
+.env
+
+# Databases
+db.sqlite3
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Static
+staticfiles/

@@ -1,0 +1,16 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CodingBit AI</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}"> </head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header"><h3>Support Bot</h3></div> <div id="chat-box" class="chat-box">
+            <div class="bot-msg">Hello! How can I help you today?</div> </div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Type a message..."> <button id="send-btn">Send</button> </div>
+    </div>
+    <script src="{% static 'chat.js' %}"></script> </body>
+</html>
